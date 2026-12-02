@@ -3,7 +3,7 @@
     "dependencies": [
         {
             "name": "twikoo",
-            "version": "1.7.13",
+            "version": "2.0.17",
             "files": [
                 {
                     "remote": "dist/twikoo.all.min.js",
@@ -17,7 +17,7 @@
         },
         {
             "name": "@waline/client",
-            "version": "3.15.2",
+            "version": "3.16.2",
             "files": [
                 {
                     "remote": "dist/waline.css",
@@ -31,7 +31,7 @@
         },
         {
             "name": "katex",
-            "version": "0.17.0",
+            "version": "0.19.1",
             "files": [
                 {
                     "remote": "dist/katex.min.js",
@@ -71,7 +71,7 @@
         },
         {
             "name": "artalk",
-            "version": "2.9.1",
+            "version": "2.10.1",
             "files": [
                 {
                     "remote": "dist/Artalk.js",
@@ -93,7 +93,7 @@
         },
         {
             "name": "@artalk/plugin-katex",
-            "version": "0.2.4",
+            "version": "0.2.5",
             "files": [
                 {
                     "remote": "dist/artalk-plugin-katex.js",
@@ -103,7 +103,7 @@
         },
         {
             "name": "@artalk/plugin-lightbox",
-            "version": "0.2.4",
+            "version": "0.2.5",
             "files": [
                 {
                     "remote": "dist/artalk-plugin-lightbox.js",
@@ -143,7 +143,7 @@
         },
         {
             "name": "wavedrom",
-            "version": "3.6.1",
+            "version": "3.8.0",
             "files": [
                 {
                     "remote": "wavedrom.min.js",
